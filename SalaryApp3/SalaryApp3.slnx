@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../SalaryApp3.Tests/SalaryApp3.Tests.csproj" />
+  <Project Path="SalaryApp3.csproj" />
+</Solution>
